@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>家庭汽车消费记录 隐私政策</title>
+<style>
+:root{color-scheme:light dark}
+body{max-width:760px;margin:0 auto;padding:32px 20px 64px;
+font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+color:#1c1c1e}
+@media (prefers-color-scheme:dark){body{color:#e8e8ea;background:#1c1c1e}
+a{color:#7aa2ff}h2{border-color:#3a3a3c}table,th,td{border-color:#3a3a3c}}
+h1{font-size:26px;line-height:1.35;margin:0 0 4px}
+.meta{color:#8a8a8e;font-size:14px;margin-bottom:28px}
+h2{font-size:19px;margin:34px 0 10px;padding-bottom:6px;border-bottom:1px solid #d1d1d6}
+p,li{margin:8px 0}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:12px 0}
+th,td{border:1px solid #d1d1d6;padding:8px 10px;text-align:left;vertical-align:top}
+th{background:rgba(128,128,128,.1)}
+strong.k{font-weight:600}
+ul{padding-left:22px}
+.note{font-size:14px;color:#8a8a8e;margin-top:36px;padding-top:14px;border-top:1px solid #d1d1d6}
+.todo{background:#fff3cd;color:#6b5200;padding:10px 12px;border-radius:6px;font-size:14px}
+@media (prefers-color-scheme:dark){.todo{background:#4a3d00;color:#ffd97a}}
+</style>
+</head>
+<body>
+
+<h1>家庭汽车消费记录 隐私政策</h1>
+<div class="meta">
+开发者：<span class="todo">【待填：与华为开发者账号实名认证一致】</span><br>
+联系方式：<span class="todo">【待填：邮箱】</span><br>
+生效日期：<span class="todo">【待填】</span>　版本：1.0
+</div>
+
+<p>本政策说明“家庭汽车消费记录”（以下简称“本应用”）如何处理您的信息。请您在使用前阅读。</p>
+
+<h2>一、核心结论</h2>
+<p><strong class="k">本应用是一款完全离线的单机应用。</strong></p>
+<ul>
+<li>本应用<strong>不联网</strong>，不包含任何网络请求代码，未申请网络权限；</li>
+<li>本应用<strong>不上传、不传输、不共享</strong>您的任何数据，没有任何服务器；</li>
+<li>本应用<strong>不含任何第三方 SDK、广告组件或数据统计组件</strong>；</li>
+<li>您记录的全部数据<strong>仅保存在您本机</strong>的应用私有目录中。</li>
+</ul>
+
+<h2>二、我们存储哪些信息</h2>
+<p>本应用不“收集”信息，仅在本机<strong>存储由您主动输入</strong>的内容，用于实现记账功能：</p>
+<table>
+<tr><th>类别</th><th>具体字段</th><th>来源</th></tr>
+<tr><td>车辆信息</td><td>品牌、型号、车牌号、VIN（车架号）、动力类型（燃油/纯电/插混/油混）、当前里程</td><td>您手动输入</td></tr>
+<tr><td>费用记录</td><td>费用类别、金额、里程、日期、备注、地点、记账人</td><td>您手动输入</td></tr>
+<tr><td>自定义类别</td><td>类别名称、图标、颜色</td><td>您手动设置</td></tr>
+<tr><td>家庭成员</td><td>成员名称</td><td>您手动添加</td></tr>
+<tr><td>提醒事项</td><td>保养提醒（里程阈值 + 日期）、保险/年检到期日</td><td>您手动设置</td></tr>
+</table>
+<p>说明：</p>
+<ul>
+<li>“地点”是<strong>您手动输入的文本字段</strong>，本应用<strong>不申请定位权限，不获取您的位置信息</strong>；</li>
+<li>VIN 与车牌号由您自行决定是否填写，留空不影响使用。</li>
+</ul>
+
+<h2>三、我们申请的权限及用途</h2>
+<p>本应用仅申请一项权限：</p>
+<table>
+<tr><th>权限</th><th>用途</th></tr>
+<tr><td>发布后台代理提醒<br><code>ohos.permission.PUBLISH_AGENT_REMINDER</code></td>
+<td>在您设定的保养里程/日期、保险或年检到期时，由系统在您即使已关闭应用的情况下发出到期通知</td></tr>
+</table>
+<p>本应用<strong>不申请</strong>网络、定位、相机、麦克风、通讯录、通话记录、短信等其他权限。</p>
+
+<h2>四、数据存储与删除</h2>
+<ul>
+<li><strong class="k">存储位置</strong>：您设备本机，本应用私有沙箱目录内的本地数据库；其他应用无法读取。</li>
+<li><strong class="k">数据导出</strong>：您可在“设置”中主动使用 CSV 导出，文件由您通过系统文件应用自行选择保存位置；该过程不经过任何网络通道。</li>
+<li><strong class="k">数据导入</strong>：您主动选择 CSV 文件后导入，同样不经过网络。</li>
+<li><strong class="k">删除数据</strong>：您可在应用内删除单条记录或清空数据；<strong>卸载本应用将彻底删除全部本地数据</strong>，且不可恢复。请在卸载前自行导出备份。</li>
+</ul>
+
+<h2>五、未成年人个人信息</h2>
+<p>本应用面向成年车辆使用者，不面向儿童，不含儿童内容，不主动收集任何未成年人的个人信息。</p>
+
+<h2>六、本政策不包含的情形</h2>
+<p>本应用不存在以下行为，故本政策不作相应约定：向第三方提供数据、跨境数据传输、
+个性化广告推送、用户生成内容的公开传播、账号注册与登录（本应用无需注册登录）。</p>
+
+<h2>七、政策更新</h2>
+<p>若本应用未来版本引入联网功能或新的信息处理行为，我们将在版本更新说明中明确告知，
+并同步更新本政策。<strong>在更新前，本应用不会超出上述范围处理您的信息。</strong></p>
+
+<h2>八、联系我们</h2>
+<p>如对本政策有任何疑问，或需要行使与您的数据相关的权利，请联系：
+<span class="todo">【待填：邮箱】</span>。我们将在合理期限内答复。</p>
+
+<div class="note">
+本政策中关于“不联网、不收集、无第三方 SDK”的表述，均依据应用源码的实际实现作出，
+并随版本发布前复核。应用包名：<code>io.github.xxwang224.carexpensetracker</code>
+</div>
+
+</body>
+</html>
